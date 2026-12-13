@@ -1,0 +1,23 @@
+.askoria-wrapper {
+    --askoria-max-width: 860px;
+}
+.askoria-card {
+    max-width: var(--askoria-max-width);
+    border: 0;
+    border-radius: 1rem;
+}
+.askoria-wrapper .progress {
+    height: .55rem;
+}
+.askoria-wrapper fieldset {
+    border: 0;
+    padding: 0;
+    min-width: 0;
+}
+.askoria-wrapper legend {
+    float: none;
+    width: auto;
+}
+.askoria-scale-option .btn {
+    min-width: 2.75rem;
+}

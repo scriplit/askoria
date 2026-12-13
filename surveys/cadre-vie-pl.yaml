@@ -1,0 +1,252 @@
+survey_id: cadre-vie-pl
+version: 1
+title: 'Jak możemy poprawić jakość życia w naszej okolicy?'
+description: 'Ta ankieta ma na celu lepsze zrozumienie codziennego życia. Odpowiedzi będą analizowane zbiorczo. Ankieta jest anonimowa; nie zbieramy adresów e-mail.'
+completion:
+  message: 'Dziękujemy za udział. Twoje odpowiedzi zostały zapisane.'
+pages:
+  - id: informations-generales
+    title: 'Kilka informacji ogólnych'
+    questions:
+      - key: commune_type
+        label: 'W jakiego typu miejscowości mieszkasz?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Duże miasto'
+          - value: option_2
+            label: 'Średnie miasto'
+          - value: option_3
+            label: 'Małe miasto'
+          - value: option_4
+            label: 'Wieś lub obszar wiejski'
+      - key: anciennete
+        label: 'Od jak dawna mieszkasz w swojej okolicy?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Krócej niż rok'
+          - value: option_2
+            label: 'Od 1 do 3 lat'
+          - value: option_3
+            label: 'Od 4 do 10 lat'
+          - value: option_4
+            label: 'Ponad 10 lat'
+          - value: option_5
+            label: 'Bywam tu, ale tu nie mieszkam'
+      - key: age
+        label: 'Do której grupy wiekowej należysz?'
+        type: radio
+        required: false
+        options:
+          - value: option_1
+            label: 'Poniżej 18 lat'
+          - value: option_2
+            label: '18–24 lata'
+          - value: option_3
+            label: '25–34 lata'
+          - value: option_4
+            label: '35–44 lata'
+          - value: option_5
+            label: '45–54 lata'
+          - value: option_6
+            label: '55–64 lata'
+          - value: option_7
+            label: '65 lat lub więcej'
+          - value: option_8
+            label: 'Wolę nie odpowiadać'
+      - key: centre_frequency
+        label: 'Jak często odwiedzasz centrum swojej miejscowości?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Codziennie'
+          - value: option_2
+            label: 'Kilka razy w tygodniu'
+          - value: option_3
+            label: 'Raz w tygodniu'
+          - value: option_4
+            label: 'Kilka razy w miesiącu'
+          - value: option_5
+            label: 'Rzadko lub nigdy'
+  - id: satisfaction
+    title: 'Twoja ocena'
+    questions:
+      - key: cleanliness
+        label: 'Czystość ulic'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: safety
+        label: 'Bezpieczeństwo w przestrzeni publicznej'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: transport
+        label: 'Jakość transportu publicznego'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: traffic
+        label: 'Ruch drogowy i parkowanie'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: green_spaces
+        label: 'Dostępność terenów zielonych'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: shops
+        label: 'Oferta sklepów i usług'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: culture_sport
+        label: 'Obiekty kulturalne i sportowe'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: overall
+        label: 'Jak ogólnie oceniasz jakość życia w swojej okolicy?'
+        type: scale
+        required: true
+        min: 1
+        max: 10
+  - id: habitudes-priorites
+    title: 'Twoje zwyczaje i priorytety'
+    questions:
+      - key: transport_modes
+        label: 'Z jakich środków transportu korzystasz regularnie?'
+        type: checkbox
+        required: true
+        options:
+          - value: option_1
+            label: 'Samochód'
+          - value: option_2
+            label: 'Transport publiczny'
+          - value: option_3
+            label: 'Rower'
+          - value: option_4
+            label: 'Pieszo'
+          - value: option_5
+            label: 'Hulajnoga'
+          - value: option_6
+            label: 'Inny'
+      - key: places
+        label: 'Które miejsca odwiedzasz najczęściej?'
+        type: checkbox
+        required: false
+        options:
+          - value: option_1
+            label: 'Sklepy'
+          - value: option_2
+            label: 'Parki i ogrody'
+          - value: option_3
+            label: 'Restauracje i kawiarnie'
+          - value: option_4
+            label: 'Obiekty sportowe'
+          - value: option_5
+            label: 'Biblioteka lub instytucje kultury'
+          - value: option_6
+            label: 'Targowiska'
+          - value: option_7
+            label: 'Żadne z powyższych'
+      - key: problems
+        label: 'Jakie problemy należy rozwiązać w pierwszej kolejności?'
+        type: checkbox
+        required: true
+        options:
+          - value: option_1
+            label: 'Brak bezpieczeństwa'
+          - value: option_2
+            label: 'Brak czystości'
+          - value: option_3
+            label: 'Zbyt duże natężenie ruchu'
+          - value: option_4
+            label: 'Trudności z parkowaniem'
+          - value: option_5
+            label: 'Za mało sklepów'
+          - value: option_6
+            label: 'Za mało terenów zielonych'
+          - value: option_7
+            label: 'Hałas'
+          - value: option_8
+            label: 'Za mało zajęć dla młodzieży'
+          - value: option_9
+            label: 'Inny problem'
+      - key: priority
+        label: 'Który obszar należy poprawić w pierwszej kolejności?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Mobilność'
+          - value: option_2
+            label: 'Bezpieczeństwo'
+          - value: option_3
+            label: 'Środowisko'
+          - value: option_4
+            label: 'Sklepy i usługi'
+          - value: option_5
+            label: 'Kultura i rekreacja'
+          - value: option_6
+            label: 'Działalność społeczna'
+          - value: option_7
+            label: 'Usługi publiczne'
+  - id: propositions
+    title: 'Twoje propozycje'
+    questions:
+      - key: best_feature
+        label: 'Co najbardziej cenisz w swojej okolicy?'
+        type: text
+        max_length: 1000
+        required: false
+      - key: daily_change
+        label: 'Jaka zmiana najbardziej poprawiłaby Twoje codzienne życie?'
+        type: textarea
+        max_length: 5000
+        required: true
+      - key: project_idea
+        label: 'Czy masz pomysł na projekt lub inicjatywę, która mogłaby poprawić lokalne życie?'
+        type: textarea
+        max_length: 5000
+        required: false
+      - key: comment
+        label: 'Czy chcesz dodać komentarz lub uwagę?'
+        type: textarea
+        max_length: 5000
+        required: false
+  - id: aller-plus-loin
+    title: 'Jeszcze kilka pytań'
+    questions:
+      - key: meeting
+        label: 'Czy zgodzisz się wziąć udział w spotkaniu lub rozmowie na te tematy?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Tak'
+          - value: option_2
+            label: 'Nie'
+          - value: option_3
+            label: 'Być może'
+      - key: results
+        label: 'Czy chcesz otrzymać informację o wynikach tej ankiety?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Tak'
+          - value: option_2
+            label: 'Nie'

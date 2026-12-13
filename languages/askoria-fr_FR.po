@@ -1,0 +1,957 @@
+# Copyright (C) 2026 Askoria contributors
+# This file is distributed under the same license as the Askoria plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Askoria 0.6.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12T22:34:36+00:00\n"
+"PO-Revision-Date: 2026-12-12T22:27:03+00:00\n"
+"Last-Translator: Askoria translators\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: askoria\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: class-askoria-activator.php:63
+msgid "Unable to create or verify the required Askoria database tables."
+msgstr ""
+"Impossible de créer ou de vérifier les tables de base de données requises "
+"par Askoria."
+
+#: class-askoria-activator.php:68
+msgid "Unable to enable transactional storage for survey definitions."
+msgstr ""
+"Impossible d’activer le stockage transactionnel des définitions de sondage."
+
+#: class-askoria-activator.php:78
+msgid "Unable to check the previous survey identifier column."
+msgstr "Impossible de vérifier l’ancienne colonne d’identifiant du sondage."
+
+#: class-askoria-activator.php:83
+msgid "Unable to migrate existing survey identifiers."
+msgstr "Impossible de migrer les identifiants de sondage existants."
+
+#: class-askoria-activator.php:91
+msgid "Unable to initialize the default Askoria survey."
+msgstr "Impossible d’initialiser le sondage Askoria par défaut."
+
+#: class-askoria-activator.php:94
+msgid "Unable to initialize the Polish Askoria survey."
+msgstr "Impossible d’initialiser le sondage Askoria en polonais."
+
+#: class-askoria-activator.php:97
+msgid "Unable to migrate survey definition history."
+msgstr "Impossible de migrer l’historique des définitions de sondage."
+
+#: class-askoria-activator.php:108
+msgid "Unable to verify the required Askoria database tables."
+msgstr ""
+"Impossible de vérifier les tables de base de données requises par Askoria."
+
+#: class-askoria-activator.php:130
+msgid "Unable to check for existing Askoria tables."
+msgstr "Impossible de rechercher les tables Askoria existantes."
+
+#: class-askoria-activator.php:150
+msgid "Unable to check for legacy survey data."
+msgstr "Impossible de vérifier la présence d’anciennes données de sondage."
+
+#: class-askoria-activator.php:166
+msgid "Unable to check for existing survey submissions."
+msgstr "Impossible de rechercher les réponses de sondage existantes."
+
+#: class-askoria-activator.php:174
+msgid "Unable to check Askoria survey submissions."
+msgstr "Impossible de vérifier les réponses de sondage Askoria."
+
+#: class-askoria-activator.php:185
+msgid "Unable to migrate existing survey submissions."
+msgstr "Impossible de migrer les réponses de sondage existantes."
+
+#: class-askoria-admin.php:18 class-askoria-admin.php:19
+#: class-askoria-admin.php:77
+msgid "Askoria"
+msgstr "Askoria"
+
+#: class-askoria-admin.php:30 class-askoria-admin.php:543
+#: class-askoria-admin.php:587
+msgid "Access denied."
+msgstr "Accès refusé."
+
+#: class-askoria-admin.php:61
+msgid "Survey not found."
+msgstr "Sondage introuvable."
+
+#: class-askoria-admin.php:79
+msgid "The survey has been saved."
+msgstr "Le sondage a été enregistré."
+
+#: class-askoria-admin.php:82
+msgid "Surveys"
+msgstr "Sondages"
+
+#: class-askoria-admin.php:83 class-askoria-admin.php:113
+#: class-askoria-admin.php:126
+msgid "Create survey"
+msgstr "Créer un sondage"
+
+#: class-askoria-admin.php:85
+msgid "Identifier"
+msgstr "Identifiant"
+
+#: class-askoria-admin.php:85
+msgid "Title"
+msgstr "Titre"
+
+#: class-askoria-admin.php:85 class-askoria-admin.php:142
+#: class-askoria-admin.php:170
+msgid "Version"
+msgstr "Version"
+
+#: class-askoria-admin.php:85
+msgid "Pages"
+msgstr "Pages"
+
+#: class-askoria-admin.php:85
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: class-askoria-admin.php:85 class-askoria-admin.php:131
+#: class-askoria-admin.php:170
+msgid "Responses"
+msgstr "Réponses"
+
+#: class-askoria-admin.php:85
+msgid "Actions"
+msgstr "Actions"
+
+#: class-askoria-admin.php:88
+msgid "No surveys have been saved."
+msgstr "Aucun sondage n’a été enregistré."
+
+#: class-askoria-admin.php:96
+msgid "Unable to count responses for a survey."
+msgstr "Impossible de compter les réponses d’un sondage."
+
+#: class-askoria-admin.php:106
+msgid "Edit YAML"
+msgstr "Modifier le YAML"
+
+#: class-askoria-admin.php:113
+msgid "Edit survey"
+msgstr "Modifier le sondage"
+
+#: class-askoria-admin.php:124
+msgid ""
+"The survey_id is unique and cannot be changed after creation. Increase "
+"version when you change survey content. Supported types: text, textarea, "
+"radio, checkbox, and scale."
+msgstr ""
+"Le champ survey_id est unique et ne peut pas être modifié après la création. "
+"Augmentez version lorsque vous modifiez le contenu du sondage. Types pris en "
+"charge : text, textarea, radio, checkbox et scale."
+
+#: class-askoria-admin.php:126
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+#: class-askoria-admin.php:132
+#, php-format
+msgid "Responses matching filters: %d."
+msgstr "Réponses correspondant aux filtres : %d."
+
+#: class-askoria-admin.php:135 class-askoria-admin.php:170
+msgid "Survey"
+msgstr "Sondage"
+
+#: class-askoria-admin.php:137
+msgid "All surveys"
+msgstr "Tous les sondages"
+
+#: class-askoria-admin.php:144
+msgid "All versions"
+msgstr "Toutes les versions"
+
+#: class-askoria-admin.php:149
+msgid "Apply filters"
+msgstr "Appliquer les filtres"
+
+#: class-askoria-admin.php:162
+msgid "Export scope:"
+msgstr "Périmètre de l’export :"
+
+#: class-askoria-admin.php:163
+msgid "all surveys"
+msgstr "tous les sondages"
+
+#: class-askoria-admin.php:164
+msgid "all versions"
+msgstr "toutes les versions"
+
+#: class-askoria-admin.php:164
+#, php-format
+msgid "version %d"
+msgstr "version %d"
+
+#: class-askoria-admin.php:166
+msgid ""
+"Response identifiers and free-text answers may contain or reveal personal "
+"data."
+msgstr ""
+"Les identifiants de réponse et les réponses en texte libre peuvent contenir "
+"ou révéler des données personnelles."
+
+#: class-askoria-admin.php:167
+msgid "Download responses as CSV"
+msgstr "Télécharger les réponses au format CSV"
+
+#: class-askoria-admin.php:170
+msgid "ID"
+msgstr "ID"
+
+#: class-askoria-admin.php:170
+msgid "Date UTC"
+msgstr "Date UTC"
+
+#: class-askoria-admin.php:173
+msgid "No responses yet."
+msgstr "Aucune réponse pour le moment."
+
+#: class-askoria-admin.php:189
+msgid "View"
+msgstr "Consulter"
+
+#: class-askoria-admin.php:203
+msgid "Responses pagination"
+msgstr "Pagination des réponses"
+
+#: class-askoria-admin.php:205 class-askoria-public.php:247
+msgid "Previous"
+msgstr "Précédent"
+
+#: class-askoria-admin.php:207 class-askoria-public.php:213
+#, php-format
+msgid "Page %d of %d"
+msgstr "Page %d sur %d"
+
+#: class-askoria-admin.php:209 class-askoria-public.php:252
+msgid "Next"
+msgstr "Suivant"
+
+#: class-askoria-admin.php:218
+msgid "Unable to read this response."
+msgstr "Impossible de lire cette réponse."
+
+#: class-askoria-admin.php:221
+#, php-format
+msgid "Response #%1$s — %2$s v%3$s"
+msgstr "Réponse n° %1$s — %2$s v%3$s"
+
+#: class-askoria-admin.php:224
+msgid "The saved responses are not in a valid format."
+msgstr "Les réponses enregistrées ne sont pas dans un format valide."
+
+#: class-askoria-admin.php:232
+msgid ""
+"The exact definition for this older response is unavailable. Answer keys are "
+"shown."
+msgstr ""
+"La définition exacte de cette ancienne réponse est indisponible. Les clés "
+"des réponses sont affichées."
+
+#: class-askoria-admin.php:271
+msgid "Unable to read response filters."
+msgstr "Impossible de lire les filtres de réponses."
+
+#: class-askoria-admin.php:280 class-askoria-admin.php:284
+msgid "The survey filter is invalid."
+msgstr "Le filtre de sondage est invalide."
+
+#: class-askoria-admin.php:294
+msgid "Unable to read response versions."
+msgstr "Impossible de lire les versions des réponses."
+
+#: class-askoria-admin.php:304 class-askoria-admin.php:311
+msgid "The version filter is invalid."
+msgstr "Le filtre de version est invalide."
+
+#: class-askoria-admin.php:330
+msgid "Unable to count saved responses."
+msgstr "Impossible de compter les réponses enregistrées."
+
+#: class-askoria-admin.php:341
+msgid "Unable to read saved responses."
+msgstr "Impossible de lire les réponses enregistrées."
+
+#: class-askoria-admin.php:365 class-askoria-admin.php:374
+#: class-askoria-admin.php:387 class-askoria-admin.php:452
+msgid "Statistics"
+msgstr "Statistiques"
+
+#: class-askoria-admin.php:366
+msgid ""
+"Statistics are hidden until the data controller approves and configures the "
+"minimum group size (ASKORIA_MIN_GROUP_SIZE)."
+msgstr ""
+"Les statistiques sont masquées jusqu’à ce que le responsable du traitement "
+"approuve et configure la taille minimale du groupe (ASKORIA_MIN_GROUP_SIZE)."
+
+#: class-askoria-admin.php:375
+msgid ""
+"ASKORIA_MIN_GROUP_SIZE must be an integer greater than or equal to 1. "
+"Statistics remain hidden."
+msgstr ""
+"ASKORIA_MIN_GROUP_SIZE doit être un entier supérieur ou égal à 1. Les "
+"statistiques restent masquées."
+
+#: class-askoria-admin.php:384
+msgid "Unable to determine which responses to include in statistics."
+msgstr ""
+"Impossible de déterminer quelles réponses inclure dans les statistiques."
+
+#: class-askoria-admin.php:387
+msgid "No responses match the filters."
+msgstr "Aucune réponse ne correspond aux filtres."
+
+#: class-askoria-admin.php:398
+msgid "Unable to determine which response versions to aggregate."
+msgstr "Impossible de déterminer quelles versions de réponses agréger."
+
+#: class-askoria-admin.php:430
+msgid "Unable to read responses to calculate statistics."
+msgstr "Impossible de lire les réponses pour calculer les statistiques."
+
+#: class-askoria-admin.php:444
+msgid "A response contains invalid data and cannot be aggregated."
+msgstr ""
+"Une réponse contient des données invalides et ne peut pas être agrégée."
+
+#: class-askoria-admin.php:462
+#, php-format
+msgid "Responses included: %d."
+msgstr "Nombre de réponses incluses : %d."
+
+#: class-askoria-admin.php:464
+msgid ""
+"The exact definition is unavailable; question statistics cannot be "
+"calculated."
+msgstr ""
+"La définition exacte est indisponible ; les statistiques des questions ne "
+"peuvent pas être calculées."
+
+#: class-askoria-admin.php:473
+msgid "Statistics are hidden to respect the privacy threshold."
+msgstr ""
+"Les statistiques sont masquées afin de respecter le seuil de confidentialité."
+
+#: class-askoria-admin.php:477
+#, php-format
+msgid "Responses with a usable value: %d."
+msgstr "Réponses avec une valeur exploitable : %d."
+
+#: class-askoria-admin.php:479
+msgid "Number of non-empty text responses: "
+msgstr "Nombre de réponses textuelles non vides : "
+
+#: class-askoria-admin.php:483
+#, php-format
+msgid "Average: %1$s; observed range: %2$s–%3$s."
+msgstr "Moyenne : %1$s ; étendue observée : %2$s–%3$s."
+
+#: class-askoria-admin.php:513
+msgid ""
+"Each percentage is the share of included responses that selected this "
+"option; multiple choices are allowed, so percentages may total more than "
+"100%."
+msgstr ""
+"Chaque pourcentage représente la part des réponses incluses ayant "
+"sélectionné cette option ; plusieurs choix étant possibles, le total peut "
+"dépasser 100 %."
+
+#: class-askoria-admin.php:521
+msgid "No group meets the minimum privacy threshold."
+msgstr "Aucun groupe ne satisfait le seuil minimal de confidentialité."
+
+#: class-askoria-admin.php:527
+#, php-format
+msgid "Percentages calculated from responses with a usable value (n=%d)."
+msgstr ""
+"Pourcentages calculés à partir des réponses ayant une valeur exploitable "
+"(n=%d)."
+
+#: class-askoria-admin.php:528
+msgid "Answer"
+msgstr "Réponse"
+
+#: class-askoria-admin.php:528
+msgid "Count"
+msgstr "Nombre"
+
+#: class-askoria-admin.php:528
+msgid "Percentage"
+msgstr "Pourcentage"
+
+#: class-askoria-admin.php:528
+msgid "Distribution"
+msgstr "Distribution"
+
+#: class-askoria-admin.php:551
+msgid "Invalid survey operation."
+msgstr "Opération de sondage invalide."
+
+#: class-askoria-admin.php:563
+msgid "The survey identifier to edit is missing."
+msgstr "L’identifiant du sondage à modifier est manquant."
+
+#: class-askoria-admin.php:600
+msgid "Unable to determine the scope of responses to export."
+msgstr "Impossible de déterminer le périmètre des réponses à exporter."
+
+#: class-askoria-admin.php:611
+msgid "Unable to determine which versions to export."
+msgstr "Impossible de déterminer quelles versions exporter."
+
+#: class-askoria-admin.php:627 class-askoria-admin.php:632
+msgid "Unable to prepare the CSV download."
+msgstr "Impossible de préparer le téléchargement CSV."
+
+#: class-askoria-admin.php:649
+msgid "Unable to read responses for export."
+msgstr "Impossible de lire les réponses à exporter."
+
+#: class-askoria-admin.php:664
+msgid "An error occurred while generating the CSV."
+msgstr "Une erreur est survenue pendant la génération du CSV."
+
+#: class-askoria-admin.php:672
+msgid "Unable to finalize the CSV download."
+msgstr "Impossible de finaliser le téléchargement CSV."
+
+#: class-askoria-admin.php:688
+msgid "An error occurred while sending the CSV."
+msgstr "Une erreur est survenue pendant l’envoi du CSV."
+
+#: class-askoria-admin.php:703
+msgid "New survey"
+msgstr "Nouveau sondage"
+
+#: class-askoria-admin.php:704
+msgid "Survey description."
+msgstr "Description du sondage."
+
+#: class-askoria-admin.php:707
+msgid "First page"
+msgstr "Première page"
+
+#: class-askoria-admin.php:710
+msgid "Your question"
+msgstr "Votre question"
+
+#: class-askoria-public.php:126
+msgid "This survey is unavailable."
+msgstr "Ce sondage est indisponible."
+
+#: class-askoria-public.php:132
+msgid "Thank you for participating. Your responses have been recorded."
+msgstr ""
+"Merci pour votre participation. Vos réponses ont bien été enregistrées."
+
+#: class-askoria-public.php:134
+msgid "Thank you"
+msgstr "Merci"
+
+#: class-askoria-public.php:143
+msgid "Your draft has expired or is invalid. You can restart the survey."
+msgstr ""
+"Votre brouillon a expiré ou est invalide. Vous pouvez recommencer le sondage."
+
+#: class-askoria-public.php:150
+msgid ""
+"This survey definition has changed. Your previous draft cannot be resumed; "
+"please start again."
+msgstr ""
+"La définition de ce sondage a changé. Votre ancien brouillon ne peut plus "
+"être repris ; veuillez recommencer."
+
+#: class-askoria-public.php:200
+msgid "Please correct the following:"
+msgstr "Veuillez corriger les éléments suivants :"
+
+#: class-askoria-public.php:236
+msgid ""
+"Turnstile is not configured. Add both keys to wp-config.php before going "
+"live."
+msgstr ""
+"Turnstile n’est pas configuré. Ajoutez les deux clés dans wp-config.php "
+"avant la mise en production."
+
+#: class-askoria-public.php:241
+msgid "I confirm that I answered freely and agree to submit my responses."
+msgstr ""
+"Je confirme avoir répondu librement et j’accepte l’envoi de mes réponses."
+
+#: class-askoria-public.php:252
+msgid "Submit my responses"
+msgstr "Envoyer mes réponses"
+
+#: class-askoria-public.php:346
+msgid "The request is too large."
+msgstr "La requête est trop volumineuse."
+
+#: class-askoria-public.php:346
+msgid "Request Too Large"
+msgstr "Requête trop volumineuse"
+
+#: class-askoria-public.php:349
+msgid "Too many requests. Please wait before trying again."
+msgstr "Trop de requêtes. Veuillez patienter avant de réessayer."
+
+#: class-askoria-public.php:349 class-askoria-public.php:451
+msgid "Too Many Requests"
+msgstr "Trop de requêtes"
+
+#: class-askoria-public.php:356
+msgid "Unknown survey."
+msgstr "Sondage inconnu."
+
+#: class-askoria-public.php:364
+msgid "Unknown step."
+msgstr "Étape inconnue."
+
+#: class-askoria-public.php:371
+msgid "Invalid survey identifier."
+msgstr "Identifiant de sondage invalide."
+
+#: class-askoria-public.php:384
+msgid ""
+"The survey definition has changed since this draft was started. Please start "
+"again."
+msgstr ""
+"La définition du sondage a changé depuis le début de ce brouillon. Veuillez "
+"recommencer."
+
+#: class-askoria-public.php:402
+msgid "Invalid response identifier."
+msgstr "Identifiant de réponse invalide."
+
+#: class-askoria-public.php:407
+msgid "Invalid navigation direction."
+msgstr "Sens de navigation invalide."
+
+#: class-askoria-public.php:435
+msgid "Please confirm the submission of your responses."
+msgstr "Veuillez confirmer l’envoi de vos réponses."
+
+#: class-askoria-public.php:451
+msgid "Too many submission attempts. Please wait before trying again."
+msgstr "Trop de tentatives d’envoi. Veuillez patienter avant de réessayer."
+
+#: class-askoria-public.php:461
+msgid ""
+"Security verification failed. Please try again or contact the administrator "
+"if the problem persists."
+msgstr ""
+"La vérification de sécurité a échoué. Veuillez réessayer ou contacter "
+"l’administrateur si le problème persiste."
+
+#: class-askoria-public.php:493
+msgid ""
+"An error occurred while saving. Your responses have been kept; please try "
+"again."
+msgstr ""
+"Une erreur est survenue lors de l’enregistrement. Vos réponses ont été "
+"conservées ; veuillez réessayer."
+
+#: class-askoria-public.php:515 class-askoria-public.php:519
+#: class-askoria-public.php:549 class-askoria-public.php:554
+#: class-askoria-public.php:607 class-askoria-public.php:625
+#, php-format
+msgid "The answer to \"%s\" is invalid."
+msgstr "La réponse à « %s » est invalide."
+
+#: class-askoria-public.php:524 class-askoria-public.php:558
+#: class-askoria-public.php:622
+#, php-format
+msgid "The answer to \"%s\" contains an invalid choice."
+msgstr "La réponse à « %s » contient un choix invalide."
+
+#: class-askoria-public.php:537
+#, php-format
+msgid "The answer to \"%s\" must be a valid value."
+msgstr "La réponse à « %s » doit être une valeur valide."
+
+#: class-askoria-public.php:543 class-askoria-public.php:618
+#, php-format
+msgid "The answer to \"%1$s\" must be between %2$d and %3$d."
+msgstr "La réponse à « %1$s » doit être comprise entre %2$d et %3$d."
+
+#: class-askoria-public.php:567 class-askoria-public.php:629
+#, php-format
+msgid "The answer to \"%s\" exceeds the maximum length of %d characters."
+msgstr "La réponse à « %s » dépasse la longueur maximale de %d caractères."
+
+#: class-askoria-public.php:573 class-askoria-public.php:598
+#, php-format
+msgid "The question \"%s\" is required."
+msgstr "La question « %s » est obligatoire."
+
+#: class-askoria-public.php:331
+#, php-format
+msgid "Allowed number of selections: %1$d to %2$d."
+msgstr "Nombre de sélections autorisé : de %1$d à %2$d."
+
+#: class-askoria-public.php:702
+#, php-format
+msgid "The answer to \"%2$s\" must include at least %1$d option."
+msgid_plural "The answer to \"%2$s\" must include at least %1$d options."
+msgstr[0] "La réponse à « %2$s » doit inclure au moins %1$d option."
+msgstr[1] "La réponse à « %2$s » doit inclure au moins %1$d options."
+
+#: class-askoria-public.php:715
+#, php-format
+msgid "The answer to \"%2$s\" may include no more than %1$d option."
+msgid_plural "The answer to \"%2$s\" may include no more than %1$d options."
+msgstr[0] "La réponse à « %2$s » ne peut pas inclure plus de %1$d option."
+msgstr[1] "La réponse à « %2$s » ne peut pas inclure plus de %1$d options."
+
+#: class-askoria-public.php:614
+#, php-format
+msgid "The answer to \"%s\" contains invalid choices."
+msgstr "La réponse à « %s » contient des choix invalides."
+
+#: class-askoria-questions.php:29
+msgid "Unable to read this survey."
+msgstr "Impossible de lire ce sondage."
+
+#: class-askoria-questions.php:47
+msgid "Unable to read this survey definition revision."
+msgstr "Impossible de lire cette révision de la définition du sondage."
+
+#: class-askoria-questions.php:62
+msgid "The stored survey revision does not match its index."
+msgstr "La révision enregistrée du sondage ne correspond pas à son index."
+
+#: class-askoria-questions.php:73
+msgid "The current survey definition has no matching archived revision."
+msgstr ""
+"Aucune révision archivée ne correspond à la définition actuelle du sondage."
+
+#: class-askoria-questions.php:84
+msgid "Unable to read survey definition revisions."
+msgstr "Impossible de lire les révisions des définitions de sondage."
+
+#: class-askoria-questions.php:93
+msgid "A stored survey definition revision is invalid."
+msgstr "Une révision enregistrée de définition de sondage est invalide."
+
+#: class-askoria-questions.php:106
+msgid "Unable to read the survey list."
+msgstr "Impossible de lire la liste des sondages."
+
+#: class-askoria-questions.php:159
+msgid "The survey_id cannot be changed after the survey is created."
+msgstr ""
+"Le champ survey_id ne peut pas être modifié après la création du sondage."
+
+#: class-askoria-questions.php:165 class-askoria-questions.php:198
+msgid "Unable to start a survey save transaction."
+msgstr "Impossible de démarrer la transaction d’enregistrement du sondage."
+
+#: class-askoria-questions.php:172
+msgid "Unable to check the survey identifier."
+msgstr "Impossible de vérifier l’identifiant du sondage."
+
+#: class-askoria-questions.php:175
+msgid "This survey_id already exists."
+msgstr "Cet identifiant survey_id existe déjà."
+
+#: class-askoria-questions.php:188 class-askoria-questions.php:268
+msgid "Unable to save the survey. Check the database and try again."
+msgstr ""
+"Impossible d’enregistrer le sondage. Vérifiez la base de données puis "
+"réessayez."
+
+#: class-askoria-questions.php:191
+msgid "Unable to save the initial survey definition revision."
+msgstr ""
+"Impossible d’enregistrer la première révision de la définition du sondage."
+
+#: class-askoria-questions.php:194 class-askoria-questions.php:271
+msgid "Unable to commit the survey save transaction."
+msgstr "Impossible de valider la transaction d’enregistrement du sondage."
+
+#: class-askoria-questions.php:205
+msgid "Unable to read the current survey definition."
+msgstr "Impossible de lire la définition actuelle du sondage."
+
+#: class-askoria-questions.php:208
+msgid "The survey to edit could not be found."
+msgstr "Le sondage à modifier est introuvable."
+
+#: class-askoria-questions.php:217
+msgid ""
+"Increase version whenever you change the survey content; a version cannot be "
+"decreased."
+msgstr ""
+"Augmentez version à chaque modification du contenu du sondage ; une version "
+"ne peut pas être diminuée."
+
+#: class-askoria-questions.php:228
+msgid "The current survey definition conflicts with its archived revision."
+msgstr ""
+"La définition actuelle du sondage est en conflit avec sa révision archivée."
+
+#: class-askoria-questions.php:231
+msgid "Unable to archive the current survey definition."
+msgstr "Impossible d’archiver la définition actuelle du sondage."
+
+#: class-askoria-questions.php:240
+msgid "Unable to check existing survey revisions."
+msgstr "Impossible de vérifier les révisions de sondage existantes."
+
+#: class-askoria-questions.php:243
+msgid ""
+"The survey has an archived revision newer than its current definition; the "
+"version must be reconciled before editing."
+msgstr ""
+"Le sondage possède une révision archivée plus récente que sa définition "
+"actuelle ; les versions doivent être réconciliées avant toute modification."
+
+#: class-askoria-questions.php:250
+msgid ""
+"A survey definition revision with this version already exists and cannot be "
+"overwritten."
+msgstr ""
+"Une révision de définition de sondage portant cette version existe déjà et "
+"ne peut pas être remplacée."
+
+#: class-askoria-questions.php:253
+msgid "Unable to save the new survey definition revision."
+msgstr ""
+"Impossible d’enregistrer la nouvelle révision de la définition du sondage."
+
+#: class-askoria-questions.php:317
+msgid "The survey save failed and its transaction could not be rolled back."
+msgstr ""
+"L’enregistrement du sondage a échoué et sa transaction n’a pas pu être "
+"annulée."
+
+#: class-askoria-questions.php:397
+msgid "The survey YAML exceeds the maximum allowed size."
+msgstr "Le YAML du sondage dépasse la taille maximale autorisée."
+
+#: class-askoria-questions.php:458
+msgid "The YAML document must begin with a survey object."
+msgstr "Le document YAML doit commencer par un objet de sondage."
+
+#: class-askoria-questions.php:473
+msgid ""
+"survey_id must be unique, at most 100 characters, start with a lowercase "
+"letter or digit, and contain only lowercase letters, digits, hyphens, and "
+"underscores."
+msgstr ""
+"survey_id doit être unique, comporter au plus 100 caractères, commencer par "
+"une lettre minuscule ou un chiffre et ne contenir que des lettres minuscules, "
+"des chiffres, des tirets (-) et des traits de soulignement (_)."
+
+#: class-askoria-questions.php:466
+msgid "version must be an integer greater than or equal to 1."
+msgstr "version doit être un entier supérieur ou égal à 1."
+
+#: class-askoria-questions.php:470
+#, php-format
+msgid "%s must be a non-empty string."
+msgstr "%s doit être une chaîne non vide."
+
+#: class-askoria-questions.php:474
+msgid "pages must contain at least one page as a YAML list."
+msgstr "pages doit contenir au moins une page sous forme de liste YAML."
+
+#: class-askoria-questions.php:487
+msgid "Each page must have a valid id, title, and questions list."
+msgstr ""
+"Chaque page doit avoir un id, un titre et une liste de questions valides."
+
+#: class-askoria-questions.php:490
+#, php-format
+msgid "Duplicate page ID: %s."
+msgstr "Identifiant de page dupliqué : %s."
+
+#: class-askoria-questions.php:500
+msgid ""
+"Each question must define a key, label, supported type, and boolean required "
+"value."
+msgstr ""
+"Chaque question doit définir une clé, un libellé, un type pris en charge et "
+"une valeur booléenne pour required."
+
+#: class-askoria-questions.php:503
+#, php-format
+msgid "Duplicate question key: %s."
+msgstr "Clé de question dupliquée : %s."
+
+#: class-askoria-questions.php:510
+#, php-format
+msgid "The %1$s field for %2$s must be a string."
+msgstr "Le champ %1$s de %2$s doit être une chaîne."
+
+#: class-askoria-questions.php:519
+#, php-format
+msgid "max_length for %s must be between 1 and %d."
+msgstr "max_length de %s doit être compris entre 1 et %d."
+
+#: class-askoria-questions.php:522
+#, php-format
+msgid "max_length does not apply to question %s."
+msgstr "max_length ne s’applique pas à la question %s."
+
+#: class-askoria-questions.php:527
+#, php-format
+msgid "Question %s must define a non-empty options list."
+msgstr "La question %s doit définir une liste options non vide."
+
+#: class-askoria-questions.php:538
+#, php-format
+msgid "Each option for %s must define a stable value and a non-empty label."
+msgstr ""
+"Chaque option de %s doit définir une valeur stable et un libellé non vide."
+
+#: class-askoria-questions.php:541
+#, php-format
+msgid "Question %s contains a duplicate option value: %s."
+msgstr "La question %s contient une valeur d’option dupliquée : %s."
+
+#: class-askoria-questions.php:548
+#, php-format
+msgid "The min and max bounds for %s must be integers, with min less than max."
+msgstr ""
+"Les bornes min et max de %s doivent être des entiers, avec min inférieur à "
+"max."
+
+#: class-askoria-questions.php:563
+#, php-format
+msgid "The min for %s must be a non-negative integer less than the number of options."
+msgstr "Le min de %s doit être un entier positif ou nul, inférieur au nombre d’options."
+
+#: class-askoria-questions.php:566
+#, php-format
+msgid "The required checkbox question %s cannot set min to 0."
+msgstr "La question à cases à cocher obligatoire %s ne peut pas définir min à 0."
+
+#: class-askoria-questions.php:575
+#, php-format
+msgid "The max for %s must be a non-negative integer no greater than the number of options."
+msgstr "Le max de %s doit être un entier positif ou nul, au plus égal au nombre d’options."
+
+#: class-askoria-questions.php:578
+#, php-format
+msgid "The max for %s must be greater than or equal to the effective min."
+msgstr "Le max de %s doit être supérieur ou égal au min effectif."
+
+#: class-askoria-questions.php:559
+#, php-format
+msgid "Invalid visibility condition for %s: %s"
+msgstr "Condition de visibilité invalide pour %s : %s"
+
+#: class-askoria-questions.php:575
+#, php-format
+msgid "The condition for %s references an unknown question: %s."
+msgstr "La condition de %s référence une question inconnue : %s."
+
+#: class-askoria-questions.php:578
+#, php-format
+msgid ""
+"The condition for %s must compare an existing option from a radio question."
+msgstr ""
+"La condition de %s doit comparer une option existante d’une question radio."
+
+#: class-askoria-questions.php:581
+#, php-format
+msgid ""
+"The source question for the condition on %s must appear before that question."
+msgstr ""
+"La question source de la condition de %s doit apparaître avant cette "
+"question."
+
+#: class-askoria-questions.php:590
+msgid "completion.message must be a non-empty string."
+msgstr "completion.message doit être une chaîne non vide."
+
+#: class-askoria-questions.php:600
+msgid "expected question and equals to be strings."
+msgstr "question et equals doivent être des chaînes."
+
+#: class-askoria-questions.php:630
+#, php-format
+msgid "Line %d: tabs are not allowed in YAML."
+msgstr "Ligne %d : les tabulations ne sont pas autorisées dans le YAML."
+
+#: class-askoria-questions.php:635
+#, php-format
+msgid "Line %d: use space indentation in multiples of two."
+msgstr "Ligne %d : utilisez une indentation par espaces, multiple de deux."
+
+#: class-askoria-questions.php:640
+msgid "The YAML document is empty."
+msgstr "Le document YAML est vide."
+
+#: class-askoria-questions.php:649
+msgid "unexpected indentation"
+msgstr "indentation inattendue"
+
+#: class-askoria-questions.php:656
+msgid "misindented YAML block"
+msgstr "bloc YAML mal indenté"
+
+#: class-askoria-questions.php:673
+#, php-format
+msgid "duplicate key \"%s\""
+msgstr "clé dupliquée « %s »"
+
+#: class-askoria-questions.php:691
+msgid "a sequence item must use \"-\" followed by a space"
+msgstr "un élément de séquence doit utiliser « - » suivi d’une espace"
+
+#: class-askoria-questions.php:697
+msgid "empty list item"
+msgstr "élément de liste vide"
+
+#: class-askoria-questions.php:743
+msgid "expected an entry in the form \"key: value\""
+msgstr "entrée attendue sous la forme « clé: valeur »"
+
+#: class-askoria-questions.php:766
+msgid "unterminated single-quoted string"
+msgstr "chaîne entre apostrophes non terminée"
+
+#: class-askoria-questions.php:773
+msgid "invalid double-quoted string"
+msgstr "chaîne entre guillemets invalide"
+
+#: class-askoria-questions.php:778
+msgid "unsupported YAML syntax; use a plain or quoted string"
+msgstr ""
+"syntaxe YAML non prise en charge ; utilisez une chaîne simple ou entre "
+"guillemets"
+
+#: class-askoria-questions.php:786
+#, php-format
+msgid "Line %1$d: %2$s."
+msgstr "Ligne %1$d : %2$s."
+
+#: class-askoria-results.php:221
+msgid "An export header is not valid UTF-8."
+msgstr "Un en-tête d’export n’est pas en UTF-8 valide."
+
+#: class-askoria-results.php:234
+msgid "A response contains invalid answer data and cannot be exported."
+msgstr ""
+"Une réponse contient des données invalides et ne peut pas être exportée."
+
+#: class-askoria-results.php:257
+msgid "An export value is not valid UTF-8."
+msgstr "Une valeur d’export n’est pas en UTF-8 valide."

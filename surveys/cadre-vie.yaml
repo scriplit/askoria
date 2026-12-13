@@ -1,0 +1,252 @@
+survey_id: cadre-vie
+version: 2
+title: 'Comment améliorer notre cadre de vie ?'
+description: 'Cette enquête vise à mieux comprendre votre quotidien. Vos réponses seront analysées globalement. Le questionnaire est anonyme ; l’adresse e-mail est facultative.'
+completion:
+  message: 'Merci pour votre participation. Vos réponses ont bien été enregistrées.'
+pages:
+  - id: informations-generales
+    title: 'Quelques informations générales'
+    questions:
+      - key: commune_type
+        label: 'Dans quel type de commune habitez-vous ?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Grande ville'
+          - value: option_2
+            label: 'Ville moyenne'
+          - value: option_3
+            label: 'Petite ville'
+          - value: option_4
+            label: 'Village ou zone rurale'
+      - key: anciennete
+        label: 'Depuis combien de temps habitez-vous dans votre quartier ?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Moins d’un an'
+          - value: option_2
+            label: 'Entre 1 et 3 ans'
+          - value: option_3
+            label: 'Entre 4 et 10 ans'
+          - value: option_4
+            label: 'Plus de 10 ans'
+          - value: option_5
+            label: 'Je le fréquente sans y habiter'
+      - key: age
+        label: 'Quelle est votre tranche d’âge ?'
+        type: radio
+        required: false
+        options:
+          - value: option_1
+            label: 'Moins de 18 ans'
+          - value: option_2
+            label: '18–24 ans'
+          - value: option_3
+            label: '25–34 ans'
+          - value: option_4
+            label: '35–44 ans'
+          - value: option_5
+            label: '45–54 ans'
+          - value: option_6
+            label: '55–64 ans'
+          - value: option_7
+            label: '65 ans et plus'
+          - value: option_8
+            label: 'Je préfère ne pas répondre'
+      - key: centre_frequency
+        label: 'À quelle fréquence fréquentez-vous le centre de votre commune ?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Tous les jours'
+          - value: option_2
+            label: 'Plusieurs fois par semaine'
+          - value: option_3
+            label: 'Une fois par semaine'
+          - value: option_4
+            label: 'Quelques fois par mois'
+          - value: option_5
+            label: 'Rarement ou jamais'
+  - id: satisfaction
+    title: 'Votre satisfaction'
+    questions:
+      - key: cleanliness
+        label: 'La propreté des rues'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: safety
+        label: 'La sécurité dans les espaces publics'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: transport
+        label: 'La qualité des transports en commun'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: traffic
+        label: 'La circulation et le stationnement'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: green_spaces
+        label: 'La présence d’espaces verts'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: shops
+        label: 'L’offre de commerces et de services'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: culture_sport
+        label: 'Les équipements culturels et sportifs'
+        type: scale
+        required: true
+        min: 1
+        max: 5
+      - key: overall
+        label: 'Globalement, comment évaluez-vous la qualité de vie dans votre quartier ?'
+        type: scale
+        required: true
+        min: 1
+        max: 10
+  - id: habitudes-priorites
+    title: 'Vos habitudes et vos priorités'
+    questions:
+      - key: transport_modes
+        label: 'Quels moyens de transport utilisez-vous régulièrement ?'
+        type: checkbox
+        required: true
+        options:
+          - value: option_1
+            label: 'Voiture'
+          - value: option_2
+            label: 'Transports en commun'
+          - value: option_3
+            label: 'Vélo'
+          - value: option_4
+            label: 'Marche'
+          - value: option_5
+            label: 'Trottinette'
+          - value: option_6
+            label: 'Autre'
+      - key: places
+        label: 'Quels lieux fréquentez-vous le plus souvent ?'
+        type: checkbox
+        required: false
+        options:
+          - value: option_1
+            label: 'Commerces'
+          - value: option_2
+            label: 'Parcs et jardins'
+          - value: option_3
+            label: 'Restaurants et cafés'
+          - value: option_4
+            label: 'Équipements sportifs'
+          - value: option_5
+            label: 'Bibliothèque ou lieux culturels'
+          - value: option_6
+            label: 'Marchés'
+          - value: option_7
+            label: 'Aucun de ceux-ci'
+      - key: problems
+        label: 'Quels sont les problèmes les plus importants à résoudre ?'
+        type: checkbox
+        required: true
+        options:
+          - value: option_1
+            label: 'Insécurité'
+          - value: option_2
+            label: 'Manque de propreté'
+          - value: option_3
+            label: 'Circulation trop dense'
+          - value: option_4
+            label: 'Difficultés de stationnement'
+          - value: option_5
+            label: 'Manque de commerces'
+          - value: option_6
+            label: 'Manque d’espaces verts'
+          - value: option_7
+            label: 'Nuisances sonores'
+          - value: option_8
+            label: 'Manque d’activités pour les jeunes'
+          - value: option_9
+            label: 'Autre'
+      - key: priority
+        label: 'Quel domaine devrait être amélioré en priorité ?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Mobilité'
+          - value: option_2
+            label: 'Sécurité'
+          - value: option_3
+            label: 'Environnement'
+          - value: option_4
+            label: 'Commerces'
+          - value: option_5
+            label: 'Culture et loisirs'
+          - value: option_6
+            label: 'Vie associative'
+          - value: option_7
+            label: 'Services publics'
+  - id: propositions
+    title: 'Vos propositions'
+    questions:
+      - key: best_feature
+        label: 'Qu’appréciez-vous le plus dans votre quartier ?'
+        type: text
+        max_length: 1000
+        required: false
+      - key: daily_change
+        label: 'Quel changement améliorerait le plus votre quotidien ?'
+        type: textarea
+        max_length: 5000
+        required: true
+      - key: project_idea
+        label: 'Avez-vous une idée de projet ou d’initiative qui pourrait améliorer la vie locale ?'
+        type: textarea
+        max_length: 5000
+        required: false
+      - key: comment
+        label: 'Souhaitez-vous ajouter un commentaire ou une remarque ?'
+        type: textarea
+        max_length: 5000
+        required: false
+  - id: aller-plus-loin
+    title: 'Pour aller un peu plus loin'
+    questions:
+      - key: meeting
+        label: 'Accepteriez-vous de participer à une réunion ou à un échange sur ces sujets ?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Oui'
+          - value: option_2
+            label: 'Non'
+          - value: option_3
+            label: 'Peut-être'
+      - key: results
+        label: 'Souhaitez-vous être informé(e) des résultats de cette enquête ?'
+        type: radio
+        required: true
+        options:
+          - value: option_1
+            label: 'Oui'
+          - value: option_2
+            label: 'Non'
